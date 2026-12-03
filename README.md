@@ -1,2 +1,2 @@
-# specialisation_in_toys
-Architecture Composition and Implied Specialisation in Toy Language Models
+## Architecture Composition and Implied Specialisation in Toy Language Models
+This experiment-stream is motivated by the intuition that different components enable different capabilities for a model’s expressivity (ie. based on what it inputs and what it “needs to output”, different components excel at different tasks) [Dong et al 2025], [Dissecting Attention and MLP Roles: A Study of Domain Specialisation in LLMs 2026]. I want to investigate how a component’s “comparative advantages”, in terms of capabilities, can be inferred by its structure (ie. feed forward vs. sparse MoE vs. MQA) and, thus, based on the expressive requirements of language modelling, the optimal composition of components.
